@@ -6,6 +6,7 @@ The platform is powerful but dense, and engagement is dropping because users str
 
 Your Chief Product Officer wants to unlock Ascend IQ for your top 50 enterprise accounts next month to protect the quarter, and Sales is already promoting the feature to key accounts.
 
-**Your challenge.** You are under real pressure to ship and stop the churn, and your enterprise clients are unforgiving. If Ascend IQ performs well, you protect the quarter. If it gives a poor answer to the wrong client, you can do lasting damage to the relationship. The question in front of you is whether Ascend IQ's current performance clears the quality bar required to put it in front of your most valuable clients.
+## **Your challenge.** 
+You are under real pressure to ship and stop the churn, and your enterprise clients are unforgiving. If Ascend IQ performs well, you protect the quarter. If it gives a poor answer to the wrong client, you can do lasting damage to the relationship. The question in front of you is whether Ascend IQ's current performance clears the quality bar required to put it in front of your most valuable clients.
 
 > Your goal: the engineering team has delivered the final MVP build, so you audit its performance logs, weigh both the quality of its answers and the soundness of how it reaches them, and deliver a defensible recommendation to SHIP or HOLD.
