@@ -1,4 +1,4 @@
-Ascend Analytics & Ascend IQ
+# Ascend Analytics & Ascend IQ
 Imagine you are the Group Product Manager at Ascend Analytics, a premium B2B market-intelligence platform. Your clients are VP-level strategists and product leaders at Fortune 500 companies who pay upward of $50,000 a year for verified data to inform their roadmaps.
 
 The platform is powerful but dense, and engagement is dropping because users struggle to find specific insights quickly. Q4 retention targets are at risk, with customers complaining that getting a simple answer takes too long. To ease that friction, your team built Ascend IQ, a customer-facing AI agent that answers plain-language questions like "Compare the pricing models of Stripe and Adyen" or "Summarize the negative G2 reviews for Salesforce," returning answers in seconds where users would otherwise dig through the platform by hand.
